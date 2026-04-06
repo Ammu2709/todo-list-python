@@ -1,4 +1,4 @@
-tasks = []
+my_tasks = []
 
 while True:
     print("\n--- TO DO LIST ---")
